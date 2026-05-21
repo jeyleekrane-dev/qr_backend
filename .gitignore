@@ -1,0 +1,55 @@
+# Django / Python
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+local_settings.py
+
+# Environment variables
+.env
+.env.*
+
+# Virtualenv
+.venv/
+venv/
+
+# Coverage / testing
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# Byte-compiled / caches
+__pycache__/
+*.so
+*.pyd
+
+# Node
+node_modules/
+
+# Static/media built artifacts
+staticfiles/
+media/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PostgreSQL (if used locally)
+*.sqlite3
+*.sqlite3-journal
+
+# Docker
+*.env
+
+# Logs folder created by the app
+logs/
+
+# Migrations (keep if you commit migrations; comment out otherwise)
+# **/migrations/
+
