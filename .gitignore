@@ -50,6 +50,6 @@ Thumbs.db
 # Logs folder created by the app
 logs/
 
-# Migrations (keep if you commit migrations; comment out otherwise)
-# **/migrations/
+Migrations (keep if you commit migrations; comment out otherwise)
+**/migrations/
 
